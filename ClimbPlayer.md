@@ -20,6 +20,16 @@ The `radiusDiff` and `distDiff` variables changes the spherecast that performs t
 #### Stamina
 Running will deplete stamina with `sprintCost` per second and jumping will instantly deplete stamina with `jumpCost`. Note that the stamina will only be depleted if the player has enough stamina to perform the action. After performing an action that consumes stamina, the stamina will start to recharge after `rechargeCooldown` seconds, by `rechargeRate` per second.
 
+## Cheats
+- Clear the console by pressing `§` (above the tab key on swedish keyboard)
+- Toggle night vision by pressing `C`
+- Toggle noclip (to fly and go through walls) by pressing `V`.
+- Toggle god mode (invincibility) by pressing `B`
+- Teleport to the start elevator by pressing `Home`
+- Teleport to the end elevator by pressing `End`
+- Set marker by pressing `Return` (Enter)
+- Teleport to marker by pressing `Backspace`
+
 ## Weapon Handler
 ## Interactor
 ## Hidden Inventory
