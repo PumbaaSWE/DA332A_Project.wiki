@@ -1,0 +1,1 @@
+TODO: Establish what layers should be in the project and which properties they have. And clean up in the unity project.
