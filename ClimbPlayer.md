@@ -1,7 +1,7 @@
-# ClimbPlayer prefab
-(Successor to NonphysPlayer)
+# ClimbPlayerNoGun prefab
+(Successor to ClimbPlayer, NonphysPlayer)
 
-The `ClimbPlayer` prefab is the most recent player prefab, so that's the one you should put in your scenes. The prefab contains a camera in itself. Make sure no other cameras are active in the scene where you're using the prefab.
+The `ClimbPlayerNoGun` prefab is the most recent player prefab, so that's the one you should put in your scenes. The prefab contains a camera in itself. Make sure no other cameras are active in the scene where you're using the prefab.
 
 ## Nonphys Controller
 The controller has a `mouseSensitivity` value, which is private at the moment. This can be changed later when it's needed.
