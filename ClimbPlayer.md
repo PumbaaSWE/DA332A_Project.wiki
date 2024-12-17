@@ -21,6 +21,8 @@ The `radiusDiff` and `distDiff` variables changes the spherecast that performs t
 Running will deplete stamina with `sprintCost` per second and jumping will instantly deplete stamina with `jumpCost`. Note that the stamina will only be depleted if the player has enough stamina to perform the action. After performing an action that consumes stamina, the stamina will start to recharge after `rechargeCooldown` seconds, by `rechargeRate` per second.
 
 ## Cheats
+Cheats can be toggled by pressing 'F12'. Note that disabling cheats doesn't actually remove actives like night vision and noclip. It only toggles the ability to toggle xd
+
 - Clear the console by pressing `§` (above the tab key on swedish keyboard)
 - Toggle night vision by pressing `C`
 - Toggle noclip (to fly and go through walls) by pressing `V`.
